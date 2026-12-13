@@ -6,7 +6,7 @@ Me chamo Luis. Trabalho com SQL, PostgreSQL, Python e Power BI, e gosto de trans
 ## Destaques
 - [REPARTE](https://github.com/TCC-RepArte)
 - [Projeto Power BI - Comercial](https://github.com/LuisGSDV/PowerBI-DSA/tree/main/Cap05%20-%20Comercial)
-- [Banco de Ordens de Serviço]([link](https://github.com/LuisGSDV/CCD110))
+- [Banco de Ordens de Serviço](https://github.com/LuisGSDV/CCD110)
 
 São Bernardo do Campo, SP
 
